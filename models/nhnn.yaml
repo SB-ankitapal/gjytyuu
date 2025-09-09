@@ -1,0 +1,9 @@
+title: nhnn
+x-stoplight:
+  id: phgj523kyrvwh
+type: object
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: dalgfhvqb1hfz

@@ -1,0 +1,25 @@
+{
+  "name": "gjytyuu",
+  "description": "",
+  "spectralExtends": [],
+  "extends": [],
+  "formats": [
+    "oas2",
+    "oas3",
+    "oas3.0",
+    "oas3.1"
+  ],
+  "aliases": {},
+  "rules": {
+    "bnn": {
+      "id": "EJ8YHG2uOMVtTgC8XX9wv",
+      "given": [],
+      "severity": "error",
+      "then": {
+        "function": ""
+      },
+      "name": "bnn"
+    }
+  },
+  "extendedDefault": false
+}
